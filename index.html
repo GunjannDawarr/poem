@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poem Generator</title>
+    
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+    
+    <div class="container">
+        <h1>Poem Generator</h1>
+        <p class="subtitle">Create beautiful poems with the power of AI</p>
+        
+        <div class="api-key-section">
+            <label for="apiKey">Gemini API Key:</label>
+            <div class="api-key-info">
+                Get your free API key from <a href="https://aistudio.google.com/app/apikey" target="_blank">Google AI Studio</a>
+            </div>
+            <input type="password" id="apiKey" placeholder="Enter your Gemini API key here..." />
+        </div>
+        
+        <div class="input-section">
+            <label for="theme">Theme or Keywords:</label>
+            <input type="text" id="theme" placeholder="e.g., love, sunset, heartbreak, dreams..." />
+        </div>
+        
+        <div class="input-section">
+            <label for="style">Poem Style:</label>
+            <select id="style">
+                <option value="free verse">Free Verse</option>
+                <option value="rhyming">Rhyming Poem</option>
+                <option value="haiku">Haiku</option>
+                <option value="sonnet">Sonnet</option>
+                <option value="limerick">Limerick</option>
+                <option value="ballad">Ballad</option>
+            </select>
+        </div>
+        
+        <button class="generate-btn" onclick="generatePoem()">Generate Poem ✨</button>
+        
+        <div class="poem-output" id="poemOutput">
+            <div class="poem-text" id="poemText"></div>
+            <div class="poem-actions">
+                <button class="action-btn" onclick="generatePoem()">Generate New Poem</button>
+                <button class="action-btn" onclick="copyPoem()">Copy Poem</button>
+                <button class="action-btn" onclick="downloadPoem()">Download</button>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>
